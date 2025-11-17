@@ -3,7 +3,7 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    height: 60vh;
+    height: 100vh;
 }
 
 input{
@@ -39,3 +39,37 @@ button{
     border: solid 2px #E9B63B;
 }
 
+.numberOfGusses{
+    font-family: 'Schoolbell', arial, serif; 
+    font-weight: bolder;
+}
+
+.showResultIncorrect{
+    color: red;
+}
+
+.showResultCorrect{
+    color: green;
+}
+.heart-icon{
+    width: 50px;
+}
+
+h1{
+    color: #C66E52;
+    padding: 40px;
+    line-height: 60px;
+}
+
+.home-btn{
+    margin-top: auto;
+    margin-bottom: 20px;
+    background-color: #758A93;
+    color: #E9B63B;
+}
+
+.level-image{
+    padding-top: 50px;
+    width: 350px;
+    height: 270px;
+}

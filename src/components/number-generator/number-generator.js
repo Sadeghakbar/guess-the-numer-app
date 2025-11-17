@@ -1,6 +1,5 @@
 import React from "react";
 
-export default function NumberGenerator(){
-    let generatedNum = Math.floor(Math.random()*1000) + 1;
-    return generatedNum;   
+export default function NumberGenerator({level}){
+    return Math.floor(Math.random()*level) + 1;
 }
